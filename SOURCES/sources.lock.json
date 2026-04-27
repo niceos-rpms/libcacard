@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 2,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "libcacard-2.8.1.tar.xz",
+      "gost12": "cfd6881fd66c8a87fbfd8b80c351a4c61b438e98b8954390a38c0d611e8ca2e1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libcacard-2.8.1.tar.xz",
+      "remote_url": "https://www.spice-space.org/download/libcacard/libcacard-2.8.1.tar.xz",
+      "sha256": "fbbf4de8cb7db5bdff5ecb672ff0dbe6939fb9f344b900d51ba6295329a332e7",
+      "size": 396472,
+      "token": "https://www.spice-space.org/download/libcacard/libcacard-2.8.1.tar.xz",
+      "wanted": "libcacard-2.8.1.tar.xz"
+    },
+    {
+      "dst_name": "db2.crypt",
+      "gost12": "fc12a6e285ab7cef3948f399726be89b4504798fa68bb8b9b9353e0ec7bd661a",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "db2.crypt",
+      "remote_url": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/db2.crypt",
+      "sha256": "3d4f1ee7978c92b819f68d8dd61259fb77fefd6dd422bbaed38ed31890687985",
+      "size": 256,
+      "token": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/db2.crypt",
+      "wanted": "db2.crypt"
+    },
+    {
+      "dst_name": "libcacard-2.8.1-sort-certificates.patch",
+      "gost12": "d25b4845a7d0738fd7544e5dc6b00dea2766c51026b87c543cc9e6a1558c916e",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "libcacard-2.8.1-sort-certificates.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/libcacard-2.8.1-sort-certificates.patch",
+      "sha256": "1e35c32c9179be3d978f142dadd9cc13235060ac076d13667ad49569a6a7ad95",
+      "size": 14944,
+      "token": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/libcacard-2.8.1-sort-certificates.patch",
+      "wanted": "libcacard-2.8.1-sort-certificates.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libcacard",
+    "dir_policy": "spec-basename",
+    "epoch": "3",
+    "evr": "3:2.8.1-1",
+    "name": "libcacard",
+    "release": "1",
+    "version": "2.8.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libcacard.spec",
+    "gost12": "5f21ac6e6ea53ad5de3b5f88aabd0b2df4eb983acfca8a9b5832dd9cf163706d",
+    "preprocessed_sha256": "8ce9f7ef5e20046f82d33f303c4d8c0ce044423002f1cf05b19d818d23b249d7",
+    "sha256": "bb804ca924b41867ff024e804471aa9049a8f51d0122cf760f6506e27296e407"
+  }
+}

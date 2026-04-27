@@ -1,0 +1,139 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libcacard:libcacard:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gcc-c++",
+      "glib2-devel",
+      "gnupg2",
+      "gnutls-utils",
+      "meson",
+      "ninja-build",
+      "nss-devel",
+      "nss-tools",
+      "opensc",
+      "openssl",
+      "pcsc-lite-devel",
+      "pkgconfig",
+      "softhsm"
+    ],
+    "Conflicts": [
+      "qemu-common < 2:2.5.0"
+    ],
+    "Requires": [
+      "libcacard(x86-64) = 3:2.8.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libcacard@2.8.1-1?epoch=3"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "204fb45e09839636e1a8f3a5b95a267c06dc0c9f034cd4e1da71203a227c1f86",
+  "metadata_format": 2,
+  "package_dir": "libcacard",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libcacard.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libcacard-2.8.1.tar.xz",
+        "gost12": "cfd6881fd66c8a87fbfd8b80c351a4c61b438e98b8954390a38c0d611e8ca2e1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libcacard-2.8.1.tar.xz",
+        "remote_url": "https://www.spice-space.org/download/libcacard/libcacard-2.8.1.tar.xz",
+        "sha256": "fbbf4de8cb7db5bdff5ecb672ff0dbe6939fb9f344b900d51ba6295329a332e7",
+        "size": 396472,
+        "token": "https://www.spice-space.org/download/libcacard/libcacard-2.8.1.tar.xz",
+        "wanted": "libcacard-2.8.1.tar.xz"
+      },
+      {
+        "dst_name": "db2.crypt",
+        "gost12": "fc12a6e285ab7cef3948f399726be89b4504798fa68bb8b9b9353e0ec7bd661a",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "db2.crypt",
+        "remote_url": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/db2.crypt",
+        "sha256": "3d4f1ee7978c92b819f68d8dd61259fb77fefd6dd422bbaed38ed31890687985",
+        "size": 256,
+        "token": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/db2.crypt",
+        "wanted": "db2.crypt"
+      },
+      {
+        "dst_name": "libcacard-2.8.1-sort-certificates.patch",
+        "gost12": "d25b4845a7d0738fd7544e5dc6b00dea2766c51026b87c543cc9e6a1558c916e",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "libcacard-2.8.1-sort-certificates.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/libcacard-2.8.1-sort-certificates.patch",
+        "sha256": "1e35c32c9179be3d978f142dadd9cc13235060ac076d13667ad49569a6a7ad95",
+        "size": 14944,
+        "token": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/libcacard-2.8.1-sort-certificates.patch",
+        "wanted": "libcacard-2.8.1-sort-certificates.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 2,
+    "total": 3
+  },
+  "spec": {
+    "epoch": "3",
+    "evr": "3:2.8.1-1",
+    "gost12": "5f21ac6e6ea53ad5de3b5f88aabd0b2df4eb983acfca8a9b5832dd9cf163706d",
+    "license": "LicenseRef-Callaway-LGPLv2+",
+    "name_tag": "libcacard",
+    "preprocessed_sha256": "8ce9f7ef5e20046f82d33f303c4d8c0ce044423002f1cf05b19d818d23b249d7",
+    "release": "1",
+    "sha256": "bb804ca924b41867ff024e804471aa9049a8f51d0122cf760f6506e27296e407",
+    "summary": "CAC (Common Access Card) library",
+    "url": "https://gitlab.freedesktop.org/spice/libcacard",
+    "version": "2.8.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org",
+      "src.fedoraproject.org",
+      "www.spice-space.org"
+    ]
+  }
+}

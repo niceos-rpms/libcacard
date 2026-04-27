@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/spice/libcacard"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-LGPLv2+"
+          }
+        }
+      ],
+      "name": "libcacard",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcacard"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3:2.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bb804ca924b41867ff024e804471aa9049a8f51d0122cf760f6506e27296e407"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "204fb45e09839636e1a8f3a5b95a267c06dc0c9f034cd4e1da71203a227c1f86"
+        }
+      ],
+      "purl": "pkg:rpm/libcacard@2.8.1-1?epoch=3",
+      "type": "library",
+      "version": "2.8.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fbbf4de8cb7db5bdff5ecb672ff0dbe6939fb9f344b900d51ba6295329a332e7"
+        }
+      ],
+      "name": "libcacard-2.8.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.spice-space.org/download/libcacard/libcacard-2.8.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libcacard-2.8.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d4f1ee7978c92b819f68d8dd61259fb77fefd6dd422bbaed38ed31890687985"
+        }
+      ],
+      "name": "db2.crypt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/db2.crypt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "db2.crypt"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e35c32c9179be3d978f142dadd9cc13235060ac076d13667ad49569a6a7ad95"
+        }
+      ],
+      "name": "libcacard-2.8.1-sort-certificates.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libcacard/raw/rawhide/f/libcacard-2.8.1-sort-certificates.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libcacard-2.8.1-sort-certificates.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/spice/libcacard"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-LGPLv2+"
+          }
+        }
+      ],
+      "name": "libcacard",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcacard"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3:2.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bb804ca924b41867ff024e804471aa9049a8f51d0122cf760f6506e27296e407"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "204fb45e09839636e1a8f3a5b95a267c06dc0c9f034cd4e1da71203a227c1f86"
+        }
+      ],
+      "purl": "pkg:rpm/libcacard@2.8.1-1?epoch=3",
+      "type": "library",
+      "version": "2.8.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
